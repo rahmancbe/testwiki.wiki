@@ -1,0 +1,25 @@
+Welcome to the testwiki wiki!
+
+
+How to use this function.
+
+I am tryin ghte demo of it.
+
+•	To register the users to Biotone Auth who are the users in your application, you need to add a step where the application can request the Vendor API for their own identification token. 
+•	In this step, your application should send the payload to https://demovendor.biotone.pro/api/v1/vendor with the following attributes and headers.
+•	On successful request(Status : 201), you will receive a unique Biotone token with length of up to 16 characters.
+ 
+Attribute name	Datatype	Description	Example
+user_id	String	This is the user identification numerical id which is generated in your application. 	12345678 (or) 
+
+johndoe (or)
+
+johndoe@example.com
+auth_type	String
+[Possible values : basic/medium/strong]	This is the Auth strength type you have configured in your vendor control panel	basic
+uuid	UUIDv4	This is the generated UUID on the time of the API request 	670207fe-fc70-4486-9d7e-db1a72b3e28f
+
+Headers:
+Biotone-Client-Key <your-client-key>
+Biotone-Access-Key <your-access-key>
+
